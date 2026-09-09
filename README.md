@@ -1,6 +1,6 @@
 # Mohd Aakib Portfolio
 
-Responsive portfolio website built from Mohd Aakib's CV, focused on Cloud, DevOps, Linux support, automation, AWS, and data analytics.
+Responsive portfolio website, focused on Cloud, DevOps, Linux support, automation, AWS, and data analytics.
 
 ## Live Site
 
