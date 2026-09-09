@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohd Aakib | DevOps & Cloud Engineer</title>
+    <meta name="description" content="Portfolio of Mohd Aakib — MCA student who has built and deployed production apps on AWS ECS using Terraform, Docker, and GitHub Actions CI/CD." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Mohd Aakib home">
+        <span class="brand-mark">MA</span>
+        <span>Mohd Aakib</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a class="mobile-cv-link" href="assets/Mohd-Aakib-CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+      </nav>
+      <a class="nav-action" href="assets/Mohd-Aakib-CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="top">
+
+      <!-- ── HERO ── -->
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">DevOps · Cloud Infrastructure · CI/CD · IaC</p>
+          <h1>Shipping production apps to AWS — automated, containerized, from code to cloud.</h1>
+          <p class="hero-text">
+            MCA student who built and deployed a full-stack application on AWS ECS using Terraform,
+            Docker, and a 2-stage GitHub Actions pipeline — currently live. Passionate about
+            infrastructure as code, automation, and reliability engineering.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">See Live Projects</a>
+            <a class="button secondary" href="mailto:mohdaakib1945@gmail.com">Email Me</a>
+          </div>
+          <div class="hero-meta" aria-label="Contact details">
+            <a href="tel:+919045520082">+91 9045520082</a>
+            <span></span>
+            <a href="mailto:mohdaakib1945@gmail.com">mohdaakib1945@gmail.com</a>
+            <span></span>
+            <a href="https://linkedin.com/in/mohd-aakib-a11015247" target="_blank" rel="noreferrer">LinkedIn</a>
+            <span></span>
+            <a href="https://github.com/mohdaakib1" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Pipeline dashboard preview">
+          <div class="console-card">
+            <div class="console-top">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="pipeline-header">
+              <span class="pipe-label">GitHub Actions · Production Pipeline</span>
+              <span class="pipe-status">✓ passed</span>
+            </div>
+            <div class="pipeline-steps">
+              <div class="pipe-step done">
+                <span class="step-dot"></span>
+                <span class="step-name">Test</span>
+                <span class="step-detail">MySQL · npm ci · check · build</span>
+                <span class="step-time">1m 12s</span>
+              </div>
+              <div class="pipe-step done">
+                <span class="step-dot"></span>
+                <span class="step-name">Docker Build</span>
+                <span class="step-detail">Image → ECR · tag: git sha</span>
+                <span class="step-time">43s</span>
+              </div>
+              <div class="pipe-step done">
+                <span class="step-dot"></span>
+                <span class="step-name">Deploy ECS</span>
+                <span class="step-detail">Fargate · ALB · stability wait</span>
+                <span class="step-time">2m 08s</span>
+              </div>
+              <div class="pipe-step done">
+                <span class="step-dot"></span>
+                <span class="step-name">Verify</span>
+                <span class="step-detail">ECR digest · service health ✓</span>
+                <span class="step-time">8s</span>
+              </div>
+            </div>
+            <div class="terminal-lines" aria-hidden="true">
+              <span>terraform apply → ECR, ECS, ALB, VPC</span>
+              <span>docker push → sha-a3f91c2</span>
+              <span>ecs service stable · 1/1 running</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── STATS BAND ── -->
+      <section class="summary-band">
+        <div>
+          <strong>Live on AWS</strong>
+          <span>ECS Fargate + ALB — production deployed</span>
+        </div>
+        <div>
+          <strong>100% IaC</strong>
+          <span>All infra provisioned via Terraform</span>
+        </div>
+        <div>
+          <strong>Zero Manual Deploys</strong>
+          <span>2-stage GitHub Actions CI/CD pipeline</span>
+        </div>
+      </section>
+
+      <!-- ── SKILLS ── -->
+      <section id="skills" class="section-shell content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Technical Stack</p>
+          <h2>Built around cloud infrastructure, containers, and automation.</h2>
+        </div>
+        <div class="skills-grid">
+          <article>
+            <div class="skill-icon">☁️</div>
+            <h3>Cloud Platforms</h3>
+            <p>AWS — EC2, S3, IAM, VPC, ECS Fargate, ECR, ALB, CloudWatch. Azure fundamentals & AKS (learning).</p>
+          </article>
+          <article>
+            <div class="skill-icon">🐳</div>
+            <h3>Containers & Orchestration</h3>
+            <p>Docker, Docker Compose, Amazon ECS Fargate. Kubernetes concepts — actively learning EKS deployment.</p>
+          </article>
+          <article>
+            <div class="skill-icon">⚙️</div>
+            <h3>CI/CD & DevOps</h3>
+            <p>GitHub Actions (multi-stage pipelines), Jenkins, Git. Automated test → build → deploy → verify workflows.</p>
+          </article>
+          <article>
+            <div class="skill-icon">🏗️</div>
+            <h3>Infrastructure as Code</h3>
+            <p>Terraform — AWS resource provisioning, state management, and repeatable infrastructure across environments.</p>
+          </article>
+          <article>
+            <div class="skill-icon">📊</div>
+            <h3>Monitoring & Observability</h3>
+            <p>AWS CloudWatch metrics and alerting. Infrastructure health monitoring, incident alerting via Telegram API.</p>
+          </article>
+          <article>
+            <div class="skill-icon">🐧</div>
+            <h3>Systems & Scripting</h3>
+            <p>Linux (Ubuntu, CentOS) — bash scripting, systemd, networking. Python, SQL for automation and analytics.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── EXPERIENCE ── -->
+      <section id="experience" class="section-shell content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Internship & Training</p>
+          <h2>Practical cloud and DevOps experience from day one.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">Mar 2025</div>
+            <div class="timeline-card">
+              <h3>Cloud & DevOps Intern</h3>
+              <p class="muted">Nullclass Edtech Pvt. Ltd. · Bangalore (Remote)</p>
+              <ul>
+                <li>Deployed and maintained a real-time web application on AWS using EC2 and S3.</li>
+                <li>Configured domain, DNS, and SSL/TLS certificate workflows using AWS services.</li>
+                <li>Set up IAM roles and security groups with least-privilege access controls.</li>
+                <li>Troubleshot Linux and AWS deployment and networking issues in live environments.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">Jan–Apr 2026</div>
+            <div class="timeline-card">
+              <h3>Data Analytics Intern</h3>
+              <p class="muted">NeoSkillz · Chennai (Remote)</p>
+              <ul>
+                <li>Built dashboards and reports using Python (Pandas), SQL, Excel, and Power BI.</li>
+                <li>Cleaned and analyzed business datasets to surface trends and actionable insights.</li>
+                <li>Delivered reporting that supported data-driven decision-making for stakeholders.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── PROJECTS ── -->
+      <section id="projects" class="section-shell content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>Real infrastructure. Real deployments. Live and running.</h2>
+        </div>
+        <div class="project-grid">
+
+          <!-- Featured project -->
+          <article class="project-card featured">
+            <div class="project-badge">LIVE ON AWS</div>
+            <div class="project-icon">📋</div>
+            <h3>Cloud-Native Todo Application</h3>
+            <p>
+              A full-stack productivity app (Node.js + MySQL) containerized with Docker and deployed
+              on AWS ECS Fargate behind an Application Load Balancer. All infrastructure — ECR, ECS
+              cluster, ALB, VPC, security groups — provisioned 100% with Terraform. Shipped via a
+              2-stage GitHub Actions pipeline: automated tests run against a MySQL service container
+              before every deploy. Zero manual deployments.
+            </p>
+            <div class="project-links">
+              <a class="project-link primary" href="http://todo-lb-1564725768.ap-south-1.elb.amazonaws.com/app" target="_blank" rel="noreferrer">
+                🌐 View Live App
+              </a>
+              <a class="project-link secondary" href="https://github.com/mohdaakib1" target="_blank" rel="noreferrer">
+                GitHub →
+              </a>
+            </div>
+            <ul class="tag-list">
+              <li>AWS ECS Fargate</li>
+              <li>Docker</li>
+              <li>Terraform</li>
+              <li>GitHub Actions</li>
+              <li>ECR</li>
+              <li>ALB</li>
+              <li>Node.js</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <!-- Second project -->
+          <article class="project-card">
+            <div class="project-icon">🤖</div>
+            <h3>AI News Agent</h3>
+            <p>
+              Automated news aggregation pipeline that fetches RSS feeds, summarizes articles using
+              OpenAI GPT API, and delivers categorized updates via Telegram and email on a schedule.
+              Built with n8n workflows including error-handling, filtering, and retry logic for
+              reliable 24/7 operation. Containerized with Docker for portable deployment.
+            </p>
+            <a class="project-link secondary" href="https://github.com/mohdaakib1" target="_blank" rel="noreferrer">
+              GitHub →
+            </a>
+            <ul class="tag-list">
+              <li>n8n</li>
+              <li>OpenAI API</li>
+              <li>Telegram API</li>
+              <li>RSS</li>
+              <li>Docker</li>
+              <li>Python</li>
+            </ul>
+          </article>
+
+          <!-- Third project -->
+          <article class="project-card">
+            <div class="project-icon">📡</div>
+            <h3>Server Monitoring Agent</h3>
+            <p>
+              Infrastructure monitoring system for Linux and AWS servers. Collects CloudWatch
+              metrics, sends instant Telegram alerts on threshold breaches, generates AI-powered
+              incident summaries, and produces scheduled health reports — all automated with n8n.
+            </p>
+            <ul class="tag-list">
+              <li>AWS CloudWatch</li>
+              <li>Python</li>
+              <li>n8n</li>
+              <li>Telegram API</li>
+              <li>Docker</li>
+              <li>Linux</li>
+            </ul>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ── EDUCATION + CERTS ── -->
+      <section id="education" class="section-shell content-section split-section">
+        <div>
+          <div class="section-heading compact">
+            <p class="eyebrow">Education</p>
+            <h2>Academic path.</h2>
+          </div>
+          <div class="education-list">
+            <article>
+              <strong>Master of Computer Applications (MCA)</strong>
+              <span>Swami Vivekanand Subharti University, Meerut · 2025 – Present</span>
+            </article>
+            <article>
+              <strong>Bachelor of Computer Applications (BCA)</strong>
+              <span>Swami Vivekanand Subharti University, Meerut · 2022 – 2025</span>
+            </article>
+            <article>
+              <strong>12th Standard</strong>
+              <span>SDSSM Inter College, Kankarkhera, Meerut · 2020 – 2022</span>
+            </article>
+            <article>
+              <strong>10th Standard</strong>
+              <span>Indian High School, Jasar Sultan Nagar, Meerut · 2019 – 2020</span>
+            </article>
+          </div>
+        </div>
+        <div>
+          <div class="section-heading compact">
+            <p class="eyebrow">Certifications</p>
+            <h2>Learning highlights.</h2>
+          </div>
+          <div class="cert-list">
+            <span>☁️ AWS Cloud Practitioner</span>
+            <span>🤖 International Seminar on AI</span>
+            <span>🛠️ Cloud Technical Series</span>
+            <span>📊 Data Analytics</span>
+            <span>🤝 Integrity Pledge — NASSCOM</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CONTACT ── -->
+      <section id="contact" class="contact-section section-shell">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to DevOps, Cloud Infrastructure, and Platform Engineering roles.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:mohdaakib1945@gmail.com">mohdaakib1945@gmail.com</a>
+          <a class="button secondary" href="https://linkedin.com/in/mohd-aakib-a11015247" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="button secondary" href="https://github.com/mohdaakib1" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button secondary" href="tel:+919045520082">+91 9045520082</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <span>Mohd Aakib — DevOps & Cloud Engineer</span>
+      <span>Meerut, India · Open to opportunities</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
